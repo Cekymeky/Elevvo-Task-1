@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collapsible Sidebar</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+</head>
+<body>
+    <header>
+
+        <div class="left">
+            <button class="menu-btn">☰</button>
+
+            <div class="logo">
+                 <a href="index.html">
+            <img src="assets/logo6.png" alt="Book Logo"> 
+                </a>
+            </div>
+        </div>
+
+
+        <div class="right">
+            <div class="profile-pic">
+                <img src="assets/user.png" alt="user">
+            </div>
+        </div>
+
+    </header>
+<aside id="sidebar" class="collapsed">
+
+  <div class="sidebar">
+    <h3>Explore</h3>
+    <ul>
+      <li><span class="material-icons">menu_book</span><span class="label">Subjects</span></li>
+<li><span class="material-icons">search</span><span class="label">Library Explorer</span></li>
+    </ul>
+  </div>
+
+  <div class="sidebar">
+    <h3>Discover</h3>
+    <ul>
+      <li><span class="material-icons">trending_up</span><span class="label">Trending</span></li>
+<li><span class="material-icons">star</span><span class="label">Recommendations</span></li>
+    </ul>
+  </div>
+
+  <div class="sidebar">
+    <h3>About</h3>
+    <ul>
+      <li><span class="material-icons">mail</span><span class="label">Contact Us</span></li>
+    </ul>
+  </div>
+
+</aside>
+
+
+    <main>
+        <div class="book-cards">
+            <img src="assets/Book 1.jpg" alt="Book 1">
+            <div class="overlay">Beyond The Ocean Door</div>
+        </div>
+        <div class="book-cards">
+            <img src="assets/Book 2.jpg" alt="Book 2">
+            <div class="overlay">Sin Eater</div>
+        </div>
+        <div class="book-cards">
+            <img src="assets/Book 3.png" alt="Book 3">
+            <div class="overlay">The Dragons Blade</div>
+        </div>
+    </main>
+
+   <script src="script.js"></script>
+</body>
+</html>
